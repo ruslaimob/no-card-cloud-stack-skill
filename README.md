@@ -1,5 +1,11 @@
 # No-Card Cloud Stack Skill — Free Hosting & Free Database, No Credit Card
 
+![no-card-cloud-stack-skill hero](assets/hero.svg)
+
+```bash
+npx skills add ruslaimob/no-card-cloud-stack-skill
+```
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue.svg)](pyproject.toml)
 [![Zero dependencies](https://img.shields.io/badge/dependencies-0-brightgreen.svg)](no_card_cloud.py)
